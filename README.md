@@ -2,4 +2,4 @@
 
 Website pemasaran Perumahan Bumi Kawaluyaan Arjasari.
 
-Alamat: https://integrasirealita-ship-it.github.io/bumikawaluyaan/
+Alamat: https://bumikawaluyaanarjasari.github.io/
