@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bumikawaluyaanarjasari.github.io/sitemap.xml
